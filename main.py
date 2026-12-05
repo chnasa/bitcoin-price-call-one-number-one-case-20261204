@@ -9,7 +9,9 @@ The forecast text below is the winner of a 16-variant pairwise tournament
 (judged by Groq + Cohere; Gemini did not run — 429 quota), chosen against
 the bounty judge's five criteria: specific price + hour + reason; one
 definite number; concrete reasoning; a clear evidence-to-number path; and
-an explicit invalidation level.
+an explicit invalidation level. The evidence-to-number path is:
+gold divergence proves crypto-specific panic, then a one-third
+retracement of the $59,457-$50,730 drop lands on $53,600.
 
 Deterministic: no input, no clock, no randomness — the same bytes on
 every run.
@@ -17,6 +19,7 @@ every run.
 
 import os
 
+# Price rounded to the nearest hundred: $53,600 (one-third retracement).
 ENTRY = (
     "$53,600 at 21:00 WIB Dec 5. Gold rose to $3,735 while crypto fell, "
     "showing the selloff was crypto-specific panic, not macro flight; as "
